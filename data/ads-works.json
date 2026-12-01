@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T10:06:21.386Z",
+  "generatedAt": "2026-12-01T20:28:06.976Z",
   "query": "author:\"Benest Couzinou\" AND property:refereed AND (database:astronomy OR database:physics)",
   "count": 7,
   "articles": [
